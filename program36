@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main() {
+    float rainfall[12];
+    float sum = 0, average;
+    int i;
+
+    printf("Enter rainfall for 12 months:\n");
+
+    for (i = 0; i < 12; i++) {
+        printf("Month %d: ", i + 1)
